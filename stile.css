@@ -1,0 +1,5 @@
+:root{color-scheme:light dark;--accent:#D7263D}
+body{font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",sans-serif;max-width:680px;margin:0 auto;padding:40px 22px 80px}
+h1{font-size:30px;margin:0 0 4px}h2{font-size:19px;margin-top:32px}
+.sub{opacity:.6;margin:0 0 28px}a{color:var(--accent)}
+li{margin:6px 0}
